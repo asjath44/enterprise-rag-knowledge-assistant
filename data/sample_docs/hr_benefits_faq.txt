@@ -1,0 +1,24 @@
+# HR Benefits FAQ
+
+> Synthetic sample document created for this portfolio project. The company
+> "Northwind Labs" and every benefit below are fictional.
+
+## Health Insurance
+
+The company pays 100 percent of the employee health insurance premium and 50 percent of dependent premiums. Coverage starts on the first day of employment, with no waiting period. The annual health check-up benefit covers one full-body screening per year for employees above 35 years of age. Dental and vision cover are included in the premium plan and optional in the standard plan.
+
+## Retirement And Equity
+
+The company matches retirement contributions up to 5 percent of base salary after 1 year of service. Stock options vest over 4 years with a 1 year cliff, meaning no options vest before the first anniversary. Employees have 90 days after leaving to exercise vested options. Equity refreshers are considered during the December performance cycle.
+
+## Parental Leave
+
+Primary caregivers receive 26 weeks of fully paid parental leave. Secondary caregivers receive 6 weeks of fully paid parental leave. Parental leave can be taken in up to 3 blocks within the first 12 months after birth or adoption. Employees returning from parental leave may work part-time at 80 percent schedule for the first month with full pay.
+
+## Learning And Development
+
+Every employee receives a learning budget of 1500 US dollars per year for courses, books and conferences. Unused learning budget does not roll over to the next year. Conference travel uses the same approval path as business travel. Internal tech talks run every second Friday and recordings are stored in the knowledge base.
+
+## Referral Bonus
+
+Employees receive a referral bonus of 2000 US dollars for engineering hires and 1000 US dollars for other roles. The bonus is paid after the referred employee completes 90 days. Managers cannot claim referral bonuses for hires into their own team.
