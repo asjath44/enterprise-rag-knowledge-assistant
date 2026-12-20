@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="306" viewBox="0 0 980 306" role="img" aria-label="Answer latency (offline core)">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: Inter, Arial, sans-serif; fill: #0f2a43; }
+  .title { font-size: 26px; font-weight: 700; }
+  .subtitle { font-size: 14px; fill: #64748b; }
+  .label { font-size: 14px; }
+  .value { font-size: 14px; font-weight: 700; }
+  .small { font-size: 12px; fill: #64748b; }
+</style>
+<text x="40" y="48" class="title">Answer latency (offline core)</text>
+<text x="40" y="76" class="subtitle">Measured during the included evaluation run; no API calls, $0.00 per query.</text>
+<text x="40" y="132" class="label">Mean</text>
+<rect x="300" y="112" width="550" height="26" rx="7" fill="#e2e8f0"/>
+<rect x="300" y="112" width="347.6" height="26" rx="7" fill="#2563eb"/>
+<text x="864" y="132" class="value">1.41 ms</text>
+<text x="40" y="184" class="label">p50</text>
+<rect x="300" y="164" width="550" height="26" rx="7" fill="#e2e8f0"/>
+<rect x="300" y="164" width="357.5" height="26" rx="7" fill="#2563eb"/>
+<text x="864" y="184" class="value">1.45 ms</text>
+<text x="40" y="236" class="label">p95</text>
+<rect x="300" y="216" width="550" height="26" rx="7" fill="#e2e8f0"/>
+<rect x="300" y="216" width="478.3" height="26" rx="7" fill="#f59e0b"/>
+<text x="864" y="236" class="value">1.94 ms</text>
+<text x="40" y="284" class="small">Source: eval/results.json — measured on the included synthetic corpus.</text>
+</svg>

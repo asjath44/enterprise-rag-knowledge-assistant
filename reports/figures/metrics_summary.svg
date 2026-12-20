@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="462" viewBox="0 0 980 462" role="img" aria-label="Measured evaluation results">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: Inter, Arial, sans-serif; fill: #0f2a43; }
+  .title { font-size: 26px; font-weight: 700; }
+  .subtitle { font-size: 14px; fill: #64748b; }
+  .label { font-size: 14px; }
+  .value { font-size: 14px; font-weight: 700; }
+  .small { font-size: 12px; fill: #64748b; }
+</style>
+<text x="40" y="48" class="title">Measured evaluation results</text>
+<text x="40" y="76" class="subtitle">30 golden questions · 8 documents · 39 chunks</text>
+<text x="40" y="132" class="label">Recall@5</text>
+<rect x="300" y="112" width="550" height="26" rx="7" fill="#e2e8f0"/>
+<rect x="300" y="112" width="550.0" height="26" rx="7" fill="#0e9594"/>
+<text x="864" y="132" class="value">100.0%</text>
+<text x="40" y="184" class="label">Citation accuracy</text>
+<rect x="300" y="164" width="550" height="26" rx="7" fill="#e2e8f0"/>
+<rect x="300" y="164" width="550.0" height="26" rx="7" fill="#0e9594"/>
+<text x="864" y="184" class="value">100.0%</text>
+<text x="40" y="236" class="label">Answer keyword coverage*</text>
+<rect x="300" y="216" width="550" height="26" rx="7" fill="#e2e8f0"/>
+<rect x="300" y="216" width="550.0" height="26" rx="7" fill="#0e9594"/>
+<text x="864" y="236" class="value">100.0%</text>
+<text x="40" y="288" class="label">Citation coverage</text>
+<rect x="300" y="268" width="550" height="26" rx="7" fill="#e2e8f0"/>
+<rect x="300" y="268" width="550.0" height="26" rx="7" fill="#0e9594"/>
+<text x="864" y="288" class="value">100.0%</text>
+<text x="40" y="340" class="label">Refusal accuracy</text>
+<rect x="300" y="320" width="550" height="26" rx="7" fill="#e2e8f0"/>
+<rect x="300" y="320" width="458.3" height="26" rx="7" fill="#f59e0b"/>
+<text x="864" y="340" class="value">83.3%</text>
+<text x="40" y="392" class="label">False refusal rate</text>
+<rect x="300" y="372" width="550" height="26" rx="7" fill="#e2e8f0"/>
+<rect x="300" y="372" width="2.0" height="26" rx="7" fill="#2563eb"/>
+<text x="864" y="392" class="value">0.0%</text>
+<text x="40" y="440" class="small">Source: eval/results.json — measured on the included synthetic corpus.</text>
+</svg>
