@@ -1,0 +1,6 @@
+# Core package (src/enterprise_rag) uses only the Python standard library.
+# These are for the interfaces and PDF ingestion.
+streamlit>=1.40,<2.0
+fastapi>=0.115,<1.0
+uvicorn>=0.30,<1.0
+pypdf>=5.0,<8.0
