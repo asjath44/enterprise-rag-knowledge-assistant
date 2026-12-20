@@ -17,12 +17,31 @@ synthesis layer, never a requirement.
 
 ![Architecture](reports/figures/architecture.svg)
 
+## 🌏 Regional real-world use cases
+
+Designed for document-heavy organisations in **Sri Lanka and India** (and
+similar settings across the Middle East and Singapore), for example:
+
+- **Sri Lanka:** bank, hospital or government staff searching policy and
+  procedure documents, where answers must cite the exact source page.
+- **India:** insurance, banking and public-sector teams searching circulars,
+  manuals and FAQs instead of escalating every question to a specialist.
+- **Middle East / Singapore:** multilingual back offices that need grounded
+  answers over internal handbooks with an audit-friendly refusal behaviour.
+
+**Adaptation notes:** the bundled corpus is synthetic English text. A real
+deployment would add Sinhala/Tamil/Hindi (or Arabic) documents and queries,
+language-aware tokenisation and synonym lists, and dense semantic embeddings
+for cross-language retrieval; document access controls and local
+data-residency requirements would need checking before indexing real files.
+No real regional data was used in this project.
+
 ## ✨ What it does
 
 - 📥 **Ingests** PDF (page-aware), Markdown, TXT and web URLs
 - ✂️ **Chunks** sentence-aware with overlap; chunks never cross a
   section/page boundary, so citations stay exact
-- 🔎 **Hybrid retrieval**: BM25 keyword search + TF-IDF vector search
+- 🔎 **Sparse lexical retrieval**: BM25 keyword search + TF-IDF vector search
   (word unigrams/bigrams + character n-grams), synonym expansion
   (PTO → leave, WFH → remote), light stemming, then feature **reranking**
   (coverage, phrase, title/section and numeric match)
@@ -41,7 +60,7 @@ synthesis layer, never a requirement.
 ```mermaid
 flowchart LR
     A[Documents<br/>PDF · MD · TXT · Web] --> B[Ingest + chunk<br/>section / page metadata]
-    B --> C[Hybrid retrieval<br/>BM25 + TF-IDF vector + reranking]
+    B --> C[Sparse lexical retrieval<br/>BM25 + TF-IDF + reranking]
     C --> D[Cited answer<br/>extractive offline<br/>or optional LLM]
     C --> E[Refusal<br/>when sources are silent]
     D --> F[Feedback + admin queue<br/>failed questions]
@@ -147,7 +166,7 @@ docker run -p 8501:8501 enterprise-rag streamlit run app/streamlit_app.py --serv
 ├── src/enterprise_rag/           # core package (stdlib only)
 │   ├── ingestion.py              # PDF / MD / TXT / web
 │   ├── chunking.py               # sentence-aware chunks + metadata
-│   ├── retrieval.py              # BM25 + TF-IDF hybrid + reranking
+│   ├── retrieval.py              # BM25 + TF-IDF sparse lexical retrieval + reranking
 │   ├── assistant.py              # cited answers, refusal, follow-ups, LLM hook
 │   ├── feedback.py               # feedback + failed-question admin store
 │   ├── config.py  ·  text.py
