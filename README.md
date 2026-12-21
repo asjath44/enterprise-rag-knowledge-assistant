@@ -104,6 +104,12 @@ Copy `.env.example` to `.env` (or export the variables) and set
 The LLM only rephrases the same retrieved passages under a strict
 grounding prompt; any failure falls back to the extractive answer.
 
+## Public-document pilot
+
+In a separate pilot on official U.S. National Archives transcripts, the search found the expected section in the first five results for **39 of 40** answerable questions. The assistant cited that section for **31 of 40**, declined **9 of 10** unsupported questions, and incorrectly declined **7 of 40** answerable questions. The 50 questions were AI-written for this pilot, not supplied by independent humans; section matches do not guarantee correct answers.
+
+[Read the baseline comparison, five failures, and reproduction steps](eval/PUBLIC_DOCUMENTS_PILOT.md).
+
 ## 📊 Evaluation on the bundled synthetic documents
 
 30 golden questions (24 answerable, including colloquial paraphrases;
