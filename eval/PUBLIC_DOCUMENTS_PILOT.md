@@ -34,3 +34,9 @@ PYTHONPATH=src python eval/run_public_documents.py
 ```
 
 The source URLs, prompts and expected sections are embedded in the script. The [saved results](public_documents_results.json) include the corpus hash, per-question rows and failures. The source pages can change; compare hashes before comparing scores.
+
+## Refusal follow-up
+
+Rerunning the formatted script reproduced every result, including **7 false refusals in 40 answerable cases**. The expected source was somewhere in the top five for all seven, but no individual candidate passed every existing evidence check. Term or weighted-term coverage was usually the blocker. Finding the right section is not the same as having enough specific evidence to emit an answer.
+
+I tested an [alternate candidate fallback](evidence_fallback_experiment.py) that can use a lower-ranked candidate only if it independently passes the same checks. Four targeted unit tests passed, but the fallback changed **zero** refusals and **zero** answers on the 50-question pilot. It was not merged into the assistant. See the [per-candidate diagnostics](evidence_fallback_diagnostics.json). The next comparison should use human-written paraphrases and test better matching rather than loosen the refusal gate just to improve this benchmark.
