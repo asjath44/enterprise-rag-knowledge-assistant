@@ -1,0 +1,304 @@
+{
+  "counts": {
+    "answerable": 40,
+    "unsupported": 10,
+    "changed_refusals": 0,
+    "changed_outputs": 0
+  },
+  "false_refusal_diagnostics": [
+    {
+      "question": "What minimum age is required to sit in the House?",
+      "expected_source": "Article I Section 2",
+      "unknown_term_share": 0.522733,
+      "candidates": [
+        {
+          "title": "Amendment VIII",
+          "score": 0.635637,
+          "coverage": 0.2,
+          "weighted_coverage": 0.206187,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XXVI",
+          "score": 0.616412,
+          "coverage": 0.2,
+          "weighted_coverage": 0.176752,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article VI",
+          "score": 0.513511,
+          "coverage": 0.2,
+          "weighted_coverage": 0.206187,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article I Section 2",
+          "score": 0.505757,
+          "coverage": 0.4,
+          "weighted_coverage": 0.271079,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XIV",
+          "score": 0.503701,
+          "coverage": 0.2,
+          "weighted_coverage": 0.176752,
+          "passes_unchanged_gate": false
+        }
+      ]
+    },
+    {
+      "question": "Where must a measure to raise revenue start?",
+      "expected_source": "Article I Section 7",
+      "unknown_term_share": 0.615673,
+      "candidates": [
+        {
+          "title": "Article I Section 8",
+          "score": 0.611477,
+          "coverage": 0.2,
+          "weighted_coverage": 0.205224,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article I Section 7",
+          "score": 0.589848,
+          "coverage": 0.2,
+          "weighted_coverage": 0.179103,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article I Section 9",
+          "score": 0.545228,
+          "coverage": 0.2,
+          "weighted_coverage": 0.179103,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article II Section 3",
+          "score": 0.022461,
+          "coverage": 0.0,
+          "weighted_coverage": 0.0,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article I Section 8",
+          "score": 0.022243,
+          "coverage": 0.0,
+          "weighted_coverage": 0.0,
+          "passes_unchanged_gate": false
+        }
+      ]
+    },
+    {
+      "question": "What fraction of both houses can override a veto?",
+      "expected_source": "Article I Section 7",
+      "unknown_term_share": 0.730304,
+      "candidates": [
+        {
+          "title": "Article I Section 7",
+          "score": 0.680691,
+          "coverage": 0.4,
+          "weighted_coverage": 0.269696,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XXV",
+          "score": 0.655266,
+          "coverage": 0.4,
+          "weighted_coverage": 0.269696,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article II Section 3",
+          "score": 0.619076,
+          "coverage": 0.4,
+          "weighted_coverage": 0.269696,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XXV",
+          "score": 0.614678,
+          "coverage": 0.4,
+          "weighted_coverage": 0.269696,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article V",
+          "score": 0.573107,
+          "coverage": 0.4,
+          "weighted_coverage": 0.269696,
+          "passes_unchanged_gate": false
+        }
+      ]
+    },
+    {
+      "question": "What age threshold must someone meet to be eligible for the presidency?",
+      "expected_source": "Article II Section 1",
+      "unknown_term_share": 0.650622,
+      "candidates": [
+        {
+          "title": "Article II Section 1",
+          "score": 0.684657,
+          "coverage": 0.285714,
+          "weighted_coverage": 0.25195,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XII",
+          "score": 0.502976,
+          "coverage": 0.142857,
+          "weighted_coverage": 0.141953,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XXVI",
+          "score": 0.431361,
+          "coverage": 0.142857,
+          "weighted_coverage": 0.109998,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XIV",
+          "score": 0.372557,
+          "coverage": 0.142857,
+          "weighted_coverage": 0.109998,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article I Section 4",
+          "score": 0.274263,
+          "coverage": 0.142857,
+          "weighted_coverage": 0.097428,
+          "passes_unchanged_gate": false
+        }
+      ]
+    },
+    {
+      "question": "Who presides over the armed forces as Commander in Chief?",
+      "expected_source": "Article II Section 2",
+      "unknown_term_share": 0.177994,
+      "candidates": [
+        {
+          "title": "Article II Section 2",
+          "score": 0.692855,
+          "coverage": 0.333333,
+          "weighted_coverage": 0.333333,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article I Section 8",
+          "score": 0.516317,
+          "coverage": 0.333333,
+          "weighted_coverage": 0.333333,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article I Section 8",
+          "score": 0.374503,
+          "coverage": 0.166667,
+          "weighted_coverage": 0.155339,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment V",
+          "score": 0.274036,
+          "coverage": 0.166667,
+          "weighted_coverage": 0.155339,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article I Section 3",
+          "score": 0.253805,
+          "coverage": 0.166667,
+          "weighted_coverage": 0.155339,
+          "passes_unchanged_gate": false
+        }
+      ]
+    },
+    {
+      "question": "What constitutional standard limits the issuance of search warrants?",
+      "expected_source": "Amendment IV",
+      "unknown_term_share": 0.166667,
+      "candidates": [
+        {
+          "title": "Amendment IV",
+          "score": 0.706282,
+          "coverage": 0.333333,
+          "weighted_coverage": 0.333333,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article I Section 8",
+          "score": 0.408426,
+          "coverage": 0.333333,
+          "weighted_coverage": 0.333333,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XII",
+          "score": 0.218733,
+          "coverage": 0.166667,
+          "weighted_coverage": 0.166667,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Article VI",
+          "score": 0.051481,
+          "coverage": 0.0,
+          "weighted_coverage": 0.0,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XXI",
+          "score": 0.030969,
+          "coverage": 0.0,
+          "weighted_coverage": 0.0,
+          "passes_unchanged_gate": false
+        }
+      ]
+    },
+    {
+      "question": "Where does the text reserve undelegated powers to the states or the people?",
+      "expected_source": "Amendment X",
+      "unknown_term_share": 0.765892,
+      "candidates": [
+        {
+          "title": "Amendment X",
+          "score": 0.798245,
+          "coverage": 0.5,
+          "weighted_coverage": 0.234108,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Preamble",
+          "score": 0.424436,
+          "coverage": 0.333333,
+          "weighted_coverage": 0.168305,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment XVII",
+          "score": 0.399782,
+          "coverage": 0.333333,
+          "weighted_coverage": 0.168305,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment IX",
+          "score": 0.391083,
+          "coverage": 0.166667,
+          "weighted_coverage": 0.144956,
+          "passes_unchanged_gate": false
+        },
+        {
+          "title": "Amendment II",
+          "score": 0.386066,
+          "coverage": 0.166667,
+          "weighted_coverage": 0.144956,
+          "passes_unchanged_gate": false
+        }
+      ]
+    }
+  ]
+}
