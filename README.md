@@ -15,6 +15,16 @@ synthesis layer, never a requirement.
 > file. Evaluation numbers below are real measurements from running the
 > included eval harness on that synthetic corpus.
 
+## Try one answer and one refusal
+
+```bash
+pip install -r requirements-dev.txt
+python scripts/make_sample_pdf.py
+PYTHONPATH=src streamlit run app/streamlit_app.py
+```
+
+Ask “Where is the assembly point during a fire evacuation?” and check the cited page. Then ask “What is the CEO's salary?” and check that it declines to answer. No API key is needed. The bundled evaluation correctly declined **5 of 6** unanswerable questions; a question about the current stock price can still incorrectly match the stock-options policy.
+
 ![Architecture](reports/figures/architecture.svg)
 
 ## 🌏 Regional real-world use cases
