@@ -104,6 +104,10 @@ Copy `.env.example` to `.env` (or export the variables) and set
 The LLM only rephrases the same retrieved passages under a strict
 grounding prompt; any failure falls back to the extractive answer.
 
+## Larger retrieval benchmark
+
+On 100 distinct public Python PEPs, the pretrained MiniLM baseline ranked the expected source first for **68 of 78** answerable questions, compared with **63 of 78** for the existing hybrid search. These were AI-written questions; a correct source match is not a correct answer. The experiment did not change the app's default retriever or refusal checks. [See the comparison, failures, and reproducible code](eval/pep/BENCHMARK.md).
+
 ## Public-document pilot
 
 In a separate pilot on official U.S. National Archives transcripts, the search found the expected section in the first five results for **39 of 40** answerable questions. The assistant cited that section for **31 of 40**, declined **9 of 10** unsupported questions, and incorrectly declined **7 of 40** answerable questions. The 50 questions were AI-written for this pilot, not supplied by independent humans; section matches do not guarantee correct answers.

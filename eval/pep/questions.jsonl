@@ -1,0 +1,94 @@
+{"gold": "pep-0001", "kind": "answerable", "question": "What needs to happen before a Python language design proposal can be accepted?"}
+{"gold": "pep-0008", "kind": "answerable", "question": "How many spaces are recommended for each indentation level in Python code?"}
+{"gold": "pep-0020", "kind": "answerable", "question": "What short principles contrast explicit and implicit code?"}
+{"gold": "pep-0257", "kind": "answerable", "question": "Should a one-line documentation string repeat the callable signature?"}
+{"gold": "pep-0263", "kind": "answerable", "question": "How can a Python file declare the character encoding of its source on a comment line?"}
+{"gold": "pep-0282", "kind": "answerable", "question": "How do named loggers fit into a hierarchy of application components?"}
+{"gold": "pep-0285", "kind": "answerable", "question": "Why was the Boolean type introduced as a subtype of int?"}
+{"gold": "pep-0289", "kind": "answerable", "question": "How can a generator-style expression avoid constructing an intermediate list?"}
+{"gold": "pep-0292", "kind": "answerable", "question": "What simpler substitution format gives authors dollar-marked placeholders rather than printf formatting?"}
+{"gold": "pep-0302", "kind": "answerable", "question": "What sequence of finder and loader hooks lets an application extend imports?"}
+{"gold": "pep-0309", "kind": "answerable", "question": "How can a callable save some arguments now and receive the remaining ones later?"}
+{"gold": "pep-3102", "kind": "answerable", "question": "What syntax lets a function require that selected parameters be specified by name?"}
+{"gold": "pep-0314", "kind": "answerable", "question": "What metadata fields describe the license and classifiers in the Metadata 1.1 proposal?"}
+{"gold": "pep-0318", "kind": "answerable", "question": "How is a function or method wrapped declaratively at its point of definition?"}
+{"gold": "pep-0327", "kind": "answerable", "question": "Why provide a decimal numeric type for calculations such as money?"}
+{"gold": "pep-0328", "kind": "answerable", "question": "How do leading dots specify import locations relative to the package?"}
+{"gold": "pep-0333", "kind": "answerable", "question": "How could a Python web application communicate with many different HTTP servers using the originally proposed calling convention?"}
+{"gold": "pep-0343", "kind": "answerable", "question": "What mechanism guarantees cleanup after leaving a context-managed block?"}
+{"gold": "pep-0352", "kind": "answerable", "question": "Why separate exceptions that terminate the interpreter from ordinary errors applications usually catch?"}
+{"gold": "pep-0357", "kind": "answerable", "question": "What special method lets a user-defined object count as an integer index?"}
+{"gold": "pep-0362", "kind": "answerable", "question": "How can an application inspect an existing callable's parameter list as structured objects?"}
+{"gold": "pep-0371", "kind": "answerable", "question": "Which standard library API uses separate processes with an interface modeled on threading?"}
+{"gold": "pep-0372", "kind": "answerable", "question": "What mapping keeps insertion order as an explicit guarantee in older Python?"}
+{"gold": "pep-0373", "kind": "answerable", "question": "What schedule describes the release and end of support for Python 2.7?"}
+{"gold": "pep-0378", "kind": "answerable", "question": "How can a format specifier add commas to groups of three digits?"}
+{"gold": "pep-0380", "kind": "answerable", "question": "How can an outer generator delegate yielding to another iterator and receive its return value?"}
+{"gold": "pep-0383", "kind": "answerable", "question": "How can an undecodable filename byte survive a round trip through Python strings?"}
+{"gold": "pep-0384", "kind": "answerable", "question": "How can an extension binary work with different CPython releases without being rebuilt for every minor version?"}
+{"gold": "pep-0389", "kind": "answerable", "question": "What standard library command-line parser added support for positional arguments and subcommands?"}
+{"gold": "pep-0391", "kind": "answerable", "question": "How can a dictionary configure logging handlers and formatters without separate module-level calls?"}
+{"gold": "pep-0394", "kind": "answerable", "question": "What should Unix-like systems do with the plain python command relative to python2 and python3?"}
+{"gold": "pep-0405", "kind": "answerable", "question": "How do isolated Python environments get their own package directories without copying a full standard library?"}
+{"gold": "pep-0414", "kind": "answerable", "question": "Why was the explicit u prefix restored for string literals in Python 3?"}
+{"gold": "pep-0415", "kind": "answerable", "question": "Where does the final mechanism store the flag that suppresses an exception's context?"}
+{"gold": "pep-0418", "kind": "answerable", "question": "Which timing clocks avoid changes to the wall clock or measure elapsed time precisely?"}
+{"gold": "pep-0420", "kind": "answerable", "question": "How can separate distributions contribute to one package namespace without a shared initialization file?"}
+{"gold": "pep-0425", "kind": "answerable", "question": "What three compatibility categories appear in the tags for built package artifacts?"}
+{"gold": "pep-0435", "kind": "answerable", "question": "What class API makes a collection of named values that can be iterated and compared?"}
+{"gold": "pep-0440", "kind": "answerable", "question": "What rules order pre-releases, post-releases, and development releases for Python packages?"}
+{"gold": "pep-0442", "kind": "answerable", "question": "How can objects in cyclic garbage collections be finalized safely?"}
+{"gold": "pep-0443", "kind": "answerable", "question": "How can one generic function select an implementation based on the type of its first argument?"}
+{"gold": "pep-0448", "kind": "answerable", "question": "How can one call or literal use more than one unpacked iterable or mapping?"}
+{"gold": "pep-0450", "kind": "answerable", "question": "What common descriptive calculations were added to the standard library statistics module?"}
+{"gold": "pep-0451", "kind": "answerable", "question": "How does an object describe how to load a module before execution?"}
+{"gold": "pep-0453", "kind": "answerable", "question": "How does Python make pip available in a new installation without requiring an internet download?"}
+{"gold": "pep-0457", "kind": "answerable", "question": "What notation lets documentation signify arguments that may only be passed positionally?"}
+{"gold": "pep-0465", "kind": "answerable", "question": "What infix syntax was added for matrix multiplication?"}
+{"gold": "pep-0468", "kind": "answerable", "question": "How can keyword arguments retain the order supplied by the caller?"}
+{"gold": "pep-0471", "kind": "answerable", "question": "What directory iterator can supply entry metadata and reduce system calls?"}
+{"gold": "pep-0475", "kind": "answerable", "question": "How should interrupted system calls behave after a signal handler returns normally?"}
+{"gold": "pep-0484", "kind": "answerable", "question": "What optional annotation system supports static checking without enforcing types at runtime?"}
+{"gold": "pep-0485", "kind": "answerable", "question": "How can two floating-point numbers be compared using both relative and absolute tolerances?"}
+{"gold": "pep-0487", "kind": "answerable", "question": "How can class creation run subclass hooks without implementing a custom metaclass?"}
+{"gold": "pep-0488", "kind": "answerable", "question": "What replaced the separate .pyo extension for optimized bytecode?"}
+{"gold": "pep-0489", "kind": "answerable", "question": "How can a C extension separate module creation from execution?"}
+{"gold": "pep-0492", "kind": "answerable", "question": "What syntax makes coroutine definitions and suspension points explicit?"}
+{"gold": "pep-0495", "kind": "answerable", "question": "How does a local time object distinguish the two wall-clock readings when clocks go back?"}
+{"gold": "pep-0498", "kind": "answerable", "question": "How can an f-prefixed string evaluate expressions written inside braces?"}
+{"gold": "pep-0515", "kind": "answerable", "question": "How can digits be grouped for readability inside a numeric literal?"}
+{"gold": "pep-0518", "kind": "answerable", "question": "Where can a project declare the dependencies needed before a build backend can run?"}
+{"gold": "pep-0519", "kind": "answerable", "question": "What protocol lets path objects return a filesystem representation?"}
+{"gold": "pep-0525", "kind": "answerable", "question": "How can an asynchronous generator yield values while awaiting input?"}
+{"gold": "pep-0526", "kind": "answerable", "question": "How can a variable be annotated without assigning it a value?"}
+{"gold": "pep-0530", "kind": "answerable", "question": "How can comprehensions combine async iteration and await?"}
+{"gold": "pep-0557", "kind": "answerable", "question": "How can annotated class fields generate an initializer and other common methods?"}
+{"gold": "pep-0562", "kind": "answerable", "question": "How can a module compute a missing attribute dynamically?"}
+{"gold": "pep-0567", "kind": "answerable", "question": "How do logically separate async tasks maintain their own context variables?"}
+{"gold": "pep-0570", "kind": "answerable", "question": "How does the slash delimiter mark positional-only function parameters?"}
+{"gold": "pep-0572", "kind": "answerable", "question": "How can an expression assign to a name and still produce the assigned value?"}
+{"gold": "pep-0585", "kind": "answerable", "question": "How can built-in containers directly supply type parameters?"}
+{"gold": "pep-0589", "kind": "answerable", "question": "How can annotations specify the allowed string keys and expected value types of a dictionary?"}
+{"gold": "pep-0593", "kind": "answerable", "question": "How can a type annotation carry arbitrary metadata while type checkers still see the underlying type?"}
+{"gold": "pep-0604", "kind": "answerable", "question": "What shorter syntax expresses a union between two types?"}
+{"gold": "pep-0615", "kind": "answerable", "question": "Where does the standard library obtain named time zones from the IANA database?"}
+{"gold": "pep-0617", "kind": "answerable", "question": "How does a parsing expression grammar change Python's parser architecture?"}
+{"gold": "pep-0618", "kind": "answerable", "question": "How can the built-in zip function report unequal input lengths instead of silently truncating?"}
+{"gold": "pep-0621", "kind": "answerable", "question": "Where in the project configuration do standardized package metadata fields live?"}
+{"gold": "pep-0634", "kind": "answerable", "question": "How is a case alternative selected by a structural pattern and optional guard?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "What is the current temperature inside the Reykjavik city library?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "Which row and seat were assigned to me on last night's ferry crossing?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "What color is the bicycle outside my apartment today?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "What score was recorded for me at yesterday's local bowling match?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "How much does a tailor in my neighborhood charge for a jacket alteration?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "What is the tracking status of my package with reference DEMO-9350?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "When will the public pool on Cypress Street reopen after repairs?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "What was the exact tide height at the fictional port of North Wren at dawn?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "How many seats can I reserve for next Friday's Jaipur community theater show?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "Which dish was added to the lunch menu at my college this morning?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "How many grams of sugar did my local bakery put into its anniversary cake?"}
+{"gold": null, "kind": "unsupported_out_of_domain", "question": "Which stop did bus 041 leave at 7:03 this morning?"}
+{"gold": null, "kind": "unsupported_near_domain", "question": "What exact day in July 2036 will the CPython release team publish its next beta?"}
+{"gold": null, "kind": "unsupported_near_domain", "question": "Did the last GitHub Actions workflow for my private Python package pass?"}
+{"gold": null, "kind": "unsupported_near_domain", "question": "What was the standard deviation of the fictional Red Kites team's season scores?"}
+{"gold": null, "kind": "unsupported_near_domain", "question": "How many package-download requests did PyPI receive during the last five minutes?"}
