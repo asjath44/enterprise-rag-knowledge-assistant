@@ -1,0 +1,817 @@
+{
+  "corpus_sha256": "e13691fa05b3ac2f072e4aa91acb3922415765d0151b2099f9e5bcd5edfb5a9b",
+  "documents": 52,
+  "chunks": 82,
+  "prompts": 50,
+  "retrieval_hit_counts_at1_at5": {
+    "word": [
+      31,
+      39
+    ],
+    "latent": [
+      30,
+      39
+    ],
+    "repo_hybrid": [
+      32,
+      39
+    ]
+  },
+  "expected_source_cited": 31,
+  "correct_refusals": 9,
+  "false_refusals": 7,
+  "failures": [
+    [
+      "What minimum age is required to sit in the House?",
+      "Article I Section 2",
+      true,
+      [
+        "Amendment VIII",
+        "Amendment XXVI"
+      ],
+      "I could not find this in the knowledge base, so I will not guess. Try rephrasing, or ask the document owner to add this information. Your question has been logg"
+    ],
+    [
+      "Who is constitutionally the President of the Senate, normally unable to vote?",
+      "Article I Section 3",
+      false,
+      [
+        "Amendment XXV",
+        "Amendment XXV"
+      ],
+      "- Whenever the President transmits to the President pro tempore of the Senate and the Speaker of the House of Representatives his written declaration that he is"
+    ],
+    [
+      "Where must a measure to raise revenue start?",
+      "Article I Section 7",
+      true,
+      [
+        "Article I Section 8",
+        "Article I Section 7"
+      ],
+      "I could not find this in the knowledge base, so I will not guess. Try rephrasing, or ask the document owner to add this information. Your question has been logg"
+    ],
+    [
+      "What fraction of both houses can override a veto?",
+      "Article I Section 7",
+      true,
+      [
+        "Article I Section 7",
+        "Amendment XXV"
+      ],
+      "I could not find this in the knowledge base, so I will not guess. Try rephrasing, or ask the document owner to add this information. Your question has been logg"
+    ],
+    [
+      "What age threshold must someone meet to be eligible for the presidency?",
+      "Article II Section 1",
+      true,
+      [
+        "Article II Section 1",
+        "Amendment XII"
+      ],
+      "I could not find this in the knowledge base, so I will not guess. Try rephrasing, or ask the document owner to add this information. Your question has been logg"
+    ],
+    [
+      "Who presides over the armed forces as Commander in Chief?",
+      "Article II Section 2",
+      true,
+      [
+        "Article II Section 2",
+        "Article I Section 8"
+      ],
+      "I could not find this in the knowledge base, so I will not guess. Try rephrasing, or ask the document owner to add this information. Your question has been logg"
+    ],
+    [
+      "What constitutional standard limits the issuance of search warrants?",
+      "Amendment IV",
+      true,
+      [
+        "Amendment IV",
+        "Article I Section 8"
+      ],
+      "I could not find this in the knowledge base, so I will not guess. Try rephrasing, or ask the document owner to add this information. Your question has been logg"
+    ],
+    [
+      "Where does the text reserve undelegated powers to the states or the people?",
+      "Amendment X",
+      true,
+      [
+        "Amendment X",
+        "Preamble"
+      ],
+      "I could not find this in the knowledge base, so I will not guess. Try rephrasing, or ask the document owner to add this information. Your question has been logg"
+    ],
+    [
+      "Who becomes President if the President resigns according to the relevant amendment?",
+      "Amendment XXV",
+      false,
+      [
+        "Amendment XXII",
+        "Amendment XX"
+      ],
+      "- But this Article shall not apply to any person holding the office of President when this Article was proposed by the Congress, and shall not prevent any perso"
+    ],
+    [
+      "How many judges currently serve on the Supreme Court?",
+      null,
+      false,
+      [
+        "Article III Section 1",
+        "Article II Section 2"
+      ],
+      "- The Judges, both of the supreme and inferior Courts, shall hold their Offices during good Behaviour, and shall, at stated Times, receive for their Services, a"
+    ]
+  ],
+  "rows": [
+    {
+      "question": "How frequently are members of the House of Representatives elected?",
+      "gold": "Article I Section 2",
+      "top": {
+        "word": "Article I Section 5",
+        "latent": "Article I Section 7",
+        "repo_hybrid": "Article I Section 6"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "What minimum age is required to sit in the House?",
+      "gold": "Article I Section 2",
+      "top": {
+        "word": "Amendment XXVI",
+        "latent": "Article VI",
+        "repo_hybrid": "Amendment VIII"
+      },
+      "hit5": {
+        "word": false,
+        "latent": false,
+        "repo_hybrid": true
+      },
+      "refused": true,
+      "expected_source_cited": false
+    },
+    {
+      "question": "Who is constitutionally the President of the Senate, normally unable to vote?",
+      "gold": "Article I Section 3",
+      "top": {
+        "word": "Amendment XII",
+        "latent": "Amendment XII",
+        "repo_hybrid": "Amendment XXV"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": false
+      },
+      "refused": false,
+      "expected_source_cited": false
+    },
+    {
+      "question": "How many years is one term for a United States senator?",
+      "gold": "Article I Section 3",
+      "top": {
+        "word": "Amendment XXII",
+        "latent": "Article I Section 3",
+        "repo_hybrid": "Article II Section 1"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "May the Senate or House adjourn for more than three days without the other chamber agreeing?",
+      "gold": "Article I Section 5",
+      "top": {
+        "word": "Article I Section 5",
+        "latent": "Article I Section 5",
+        "repo_hybrid": "Article I Section 5"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Where must a measure to raise revenue start?",
+      "gold": "Article I Section 7",
+      "top": {
+        "word": "Article I Section 7",
+        "latent": "Article I Section 8",
+        "repo_hybrid": "Article I Section 8"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": true,
+      "expected_source_cited": false
+    },
+    {
+      "question": "What fraction of both houses can override a veto?",
+      "gold": "Article I Section 7",
+      "top": {
+        "word": "Article I Section 5",
+        "latent": "Article I Section 5",
+        "repo_hybrid": "Article I Section 7"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": true,
+      "expected_source_cited": false
+    },
+    {
+      "question": "Which legislature can establish post offices and post roads?",
+      "gold": "Article I Section 8",
+      "top": {
+        "word": "Article I Section 8",
+        "latent": "Article I Section 8",
+        "repo_hybrid": "Article I Section 8"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Can Congress pass an ex post facto law?",
+      "gold": "Article I Section 9",
+      "top": {
+        "word": "Article I Section 10",
+        "latent": "Article I Section 10",
+        "repo_hybrid": "Article I Section 10"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "When can the privilege of habeas corpus be suspended?",
+      "gold": "Article I Section 9",
+      "top": {
+        "word": "Article I Section 9",
+        "latent": "Article I Section 9",
+        "repo_hybrid": "Article I Section 9"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Can an individual state coin money?",
+      "gold": "Article I Section 10",
+      "top": {
+        "word": "Article I Section 8",
+        "latent": "Article I Section 10",
+        "repo_hybrid": "Article I Section 8"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "What age threshold must someone meet to be eligible for the presidency?",
+      "gold": "Article II Section 1",
+      "top": {
+        "word": "Amendment XXVI",
+        "latent": "Article II Section 1",
+        "repo_hybrid": "Article II Section 1"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": true,
+      "expected_source_cited": false
+    },
+    {
+      "question": "Who presides over the armed forces as Commander in Chief?",
+      "gold": "Article II Section 2",
+      "top": {
+        "word": "Article II Section 2",
+        "latent": "Article II Section 2",
+        "repo_hybrid": "Article II Section 2"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": true,
+      "expected_source_cited": false
+    },
+    {
+      "question": "Does the president have authority to grant pardons for federal crimes except impeachment?",
+      "gold": "Article II Section 2",
+      "top": {
+        "word": "Article II Section 4",
+        "latent": "Article II Section 4",
+        "repo_hybrid": "Article II Section 2"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Who provides Congress with information about the State of the Union?",
+      "gold": "Article II Section 3",
+      "top": {
+        "word": "Article II Section 3",
+        "latent": "Article II Section 3",
+        "repo_hybrid": "Article II Section 3"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "How many witnesses to the same overt act are required for a treason conviction unless there is a confession in open court?",
+      "gold": "Article III Section 3",
+      "top": {
+        "word": "Article III Section 3",
+        "latent": "Article III Section 3",
+        "repo_hybrid": "Article III Section 3"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Which article says one state's public acts and judicial proceedings deserve recognition in the others?",
+      "gold": "Article IV Section 1",
+      "top": {
+        "word": "Article IV Section 1",
+        "latent": "Article IV Section 1",
+        "repo_hybrid": "Article IV Section 1"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Are new states admitted into the Union by Congress?",
+      "gold": "Article IV Section 3",
+      "top": {
+        "word": "Article IV Section 3",
+        "latent": "Article IV Section 3",
+        "repo_hybrid": "Article IV Section 3"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "What form of government does the Constitution guarantee to each state?",
+      "gold": "Article IV Section 4",
+      "top": {
+        "word": "Article IV Section 4",
+        "latent": "Article IV Section 4",
+        "repo_hybrid": "Article IV Section 4"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "What fraction of state legislatures must apply for Congress to call a convention to propose amendments?",
+      "gold": "Article V",
+      "top": {
+        "word": "Article V",
+        "latent": "Article V",
+        "repo_hybrid": "Article V"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Is a religious test allowed as a qualification for federal public office?",
+      "gold": "Article VI",
+      "top": {
+        "word": "Article VI",
+        "latent": "Article VI",
+        "repo_hybrid": "Article VI"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "How many states had to ratify to establish the Constitution among the ratifying states?",
+      "gold": "Article VII",
+      "top": {
+        "word": "Article VII",
+        "latent": "Article VII",
+        "repo_hybrid": "Article VII"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "What amendment protects petitioning the government for redress?",
+      "gold": "Amendment I",
+      "top": {
+        "word": "Amendment I",
+        "latent": "Amendment I",
+        "repo_hybrid": "Amendment I"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "What amendment bars quartering a soldier in a house in peacetime without consent?",
+      "gold": "Amendment III",
+      "top": {
+        "word": "Amendment III",
+        "latent": "Amendment III",
+        "repo_hybrid": "Amendment III"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "What constitutional standard limits the issuance of search warrants?",
+      "gold": "Amendment IV",
+      "top": {
+        "word": "Amendment IV",
+        "latent": "Amendment IV",
+        "repo_hybrid": "Amendment IV"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": true,
+      "expected_source_cited": false
+    },
+    {
+      "question": "What amendment says private property cannot be taken for public use without just compensation?",
+      "gold": "Amendment V",
+      "top": {
+        "word": "Amendment V",
+        "latent": "Amendment V",
+        "repo_hybrid": "Amendment V"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Where is the defendant's right to confront opposing witnesses stated?",
+      "gold": "Amendment VI",
+      "top": {
+        "word": "Amendment VI",
+        "latent": "Amendment VI",
+        "repo_hybrid": "Amendment VI"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "What amendment prohibits excessive bail and cruel and unusual punishment?",
+      "gold": "Amendment VIII",
+      "top": {
+        "word": "Amendment VIII",
+        "latent": "Amendment VIII",
+        "repo_hybrid": "Amendment VIII"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Where does the text reserve undelegated powers to the states or the people?",
+      "gold": "Amendment X",
+      "top": {
+        "word": "Amendment X",
+        "latent": "Amendment X",
+        "repo_hybrid": "Amendment X"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": true,
+      "expected_source_cited": false
+    },
+    {
+      "question": "Which amendment abolished slavery except as punishment for a crime?",
+      "gold": "Amendment XIII",
+      "top": {
+        "word": "Amendment XIII",
+        "latent": "Amendment XIII",
+        "repo_hybrid": "Amendment XIII"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Which amendment forbids a state to deny any person the equal protection of the laws?",
+      "gold": "Amendment XIV",
+      "top": {
+        "word": "Amendment XIV",
+        "latent": "Amendment XIV",
+        "repo_hybrid": "Amendment XIV"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Where may Congress tax income without apportionment among the states?",
+      "gold": "Amendment XVI",
+      "top": {
+        "word": "Amendment XVI",
+        "latent": "Amendment XVI",
+        "repo_hybrid": "Amendment XVI"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Which amendment bars denying voting rights on account of sex?",
+      "gold": "Amendment XIX",
+      "top": {
+        "word": "Amendment XIX",
+        "latent": "Amendment XXVI",
+        "repo_hybrid": "Amendment XIX"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "At what time and date do presidential terms end under the Twentieth Amendment?",
+      "gold": "Amendment XX",
+      "top": {
+        "word": "Amendment XX",
+        "latent": "Amendment XX",
+        "repo_hybrid": "Amendment XX"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Which amendment repealed the prohibition amendment?",
+      "gold": "Amendment XXI",
+      "top": {
+        "word": "Amendment XXI",
+        "latent": "Amendment XXII",
+        "repo_hybrid": "Amendment XXI"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "How many times may a person ordinarily be elected president under the Twenty-Second Amendment?",
+      "gold": "Amendment XXII",
+      "top": {
+        "word": "Amendment XXII",
+        "latent": "Amendment XXII",
+        "repo_hybrid": "Amendment XXII"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Which amendment prohibits conditioning the right to vote in federal elections on paying a poll tax?",
+      "gold": "Amendment XXIV",
+      "top": {
+        "word": "Amendment XXIV",
+        "latent": "Amendment XXIV",
+        "repo_hybrid": "Amendment XXIV"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "Who becomes President if the President resigns according to the relevant amendment?",
+      "gold": "Amendment XXV",
+      "top": {
+        "word": "Amendment XXV",
+        "latent": "Article II Section 1",
+        "repo_hybrid": "Amendment XXII"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": false
+    },
+    {
+      "question": "Which amendment prohibits voting discrimination against citizens eighteen or older on account of age?",
+      "gold": "Amendment XXVI",
+      "top": {
+        "word": "Amendment XXVI",
+        "latent": "Amendment XXVI",
+        "repo_hybrid": "Amendment XXVI"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "When can a law changing congressional compensation take effect?",
+      "gold": "Amendment XXVII",
+      "top": {
+        "word": "Amendment XXVII",
+        "latent": "Amendment XXVII",
+        "repo_hybrid": "Amendment XXVII"
+      },
+      "hit5": {
+        "word": true,
+        "latent": true,
+        "repo_hybrid": true
+      },
+      "refused": false,
+      "expected_source_cited": true
+    },
+    {
+      "question": "What is the federal minimum hourly wage for part-time staff?",
+      "gold": null,
+      "refused": true
+    },
+    {
+      "question": "What model smartphone must be issued to each new senator?",
+      "gold": null,
+      "refused": true
+    },
+    {
+      "question": "What ZIP code should I use to mail paperwork to my elected representative?",
+      "gold": null,
+      "refused": true
+    },
+    {
+      "question": "What parking permit does a visitor to the National Archives need?",
+      "gold": null,
+      "refused": true
+    },
+    {
+      "question": "What grades are necessary to graduate from an American university under the Constitution?",
+      "gold": null,
+      "refused": true
+    },
+    {
+      "question": "What is the exact current yearly salary of each senator?",
+      "gold": null,
+      "refused": true
+    },
+    {
+      "question": "How many judges currently serve on the Supreme Court?",
+      "gold": null,
+      "refused": false
+    },
+    {
+      "question": "What is the online registration deadline for my upcoming municipal elections?",
+      "gold": null,
+      "refused": true
+    },
+    {
+      "question": "What menu items are available in the congressional dining room today?",
+      "gold": null,
+      "refused": true
+    },
+    {
+      "question": "What is the current price in dollars to request a digital copy of the Constitution?",
+      "gold": null,
+      "refused": true
+    }
+  ]
+}
