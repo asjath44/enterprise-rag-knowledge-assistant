@@ -1,9 +1,6 @@
-# 🧭 Enterprise RAG Knowledge Assistant
+# 🔎 Offline Document Search with Citations
 
-**Project 1 of 10** in a real-world AI/ML portfolio series for AI/ML Engineer
-intern/fresher roles at top companies.
-
-Ask questions over enterprise documents — policies, handbooks, manuals,
+Ask questions over documents — policies, handbooks, manuals,
 playbooks — and get **citation-grounded answers** (including PDF page
 numbers), **refusals when the sources are silent**, follow-up handling,
 feedback collection, and an **admin failed-questions queue**. It runs
@@ -23,7 +20,7 @@ python scripts/make_sample_pdf.py
 PYTHONPATH=src streamlit run app/streamlit_app.py
 ```
 
-Ask “Where is the assembly point during a fire evacuation?” and check the cited page. Then ask “What is the CEO's salary?” and check that it declines to answer. No API key is needed. The bundled evaluation correctly declined **5 of 6** unanswerable questions; a question about the current stock price can still incorrectly match the stock-options policy.
+Ask “Where is the assembly point during a fire evacuation?” and check the cited page. Then ask “What is the CEO's salary?” and check that it declines to answer. No API key is needed. The bundled evaluation correctly declined **5 of 6** unanswerable questions on synthetic documents; a question about the current stock price can still incorrectly match the stock-options policy.
 
 ![Architecture](reports/figures/architecture.svg)
 
@@ -107,7 +104,7 @@ Copy `.env.example` to `.env` (or export the variables) and set
 The LLM only rephrases the same retrieved passages under a strict
 grounding prompt; any failure falls back to the extractive answer.
 
-## 📊 Evaluation (measured, not claimed)
+## 📊 Evaluation on the bundled synthetic documents
 
 30 golden questions (24 answerable, including colloquial paraphrases;
 6 deliberately unanswerable) over 8 synthetic documents / 39 chunks.
@@ -130,7 +127,7 @@ an honestly-labelled **keyword-coverage proxy**, not human judging.
 ![Recall by category and chunk size](reports/figures/recall_by_category_and_chunk_size.svg)
 
 **Honesty note:** 100% recall on 24 questions over 8 short, clean
-documents proves the pipeline is correct, not that it would score 100%
+documents shows how the pipeline behaved on that test, not that it would score 100%
 on a real 10,000-page wiki. The interesting behaviour is refusal:
 evaluation found and fixed (1) confident answers to unanswerable
 questions (“CEO's salary” → retirement text) via unknown-term detection,
